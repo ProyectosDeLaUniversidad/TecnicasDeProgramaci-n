@@ -1,0 +1,4 @@
+1,Equipo de Computo,Equipo de Computo,Activo,
+2,Comunicaciones,Telefonos movil,Activo,
+3,Oficinas,Equipo de oficina como silla,Activo,
+4,gaseosas,Bebidas azucaradas,Activo,

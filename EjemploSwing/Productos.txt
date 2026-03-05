@@ -1,0 +1,6 @@
+1,televisor,Electrodomesticos,50,1200000.0,
+2,pc,tecnologia,50,3000000.0,
+3,carne,Carnes,4,5000.0,
+4,Malta,Gaseosas,8,2000.0,
+4,leche,Lacteos,4,4000.0,
+14,hfjf,Lacteos,7,7.0,
